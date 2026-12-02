@@ -1,5 +1,5 @@
-# Writes the entry text for its make.fun bounty to
-# /output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt).
+# Entry program for the Sell Sunscreen to a Vampire bounty: writes the
+# line to /output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt).
 import os
 
 TEXT = "SPF 5000 'Daywalker' - because the sun is the only stake that never misses. One coat at dusk, and you can finally watch the sunrise you have only ever read about in other people's diaries."
